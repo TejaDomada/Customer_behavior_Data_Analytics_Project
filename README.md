@@ -132,7 +132,7 @@ The dashboard can be opened in Power BI Desktop. Publishing to Power BI Service 
 Add a screenshot of your actual dashboard to the repository and update the path below:
 
 ```markdown
-![Customer Shopping Behavior Dashboard](images/dashboard.png)
+![Customer Shopping Behavior Dashboard](Customer_Behavior_Dashboard.png)
 ```
 
 ## Repository Structure
